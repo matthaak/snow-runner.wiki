@@ -1,0 +1,31 @@
+Welcome to the snow-runner wiki!
+
+Snow-runner allows you to have interactive freeform scripting sessions on a ServiceNow instance. It is a Node.js-based command-line utility that runs on Mac, Linux, and Windows and takes the place of ServiceNow's cumbersome "Scripts - Background" module.
+
+<!-- Here's an example of an interactive session that behaves like a shell or database client:
+
+ 
+ $ node run YWRtaW46YWRtaW4K@demo021 -i
+ > gs.print("Hello World");
+ > 
+ Submitting to demo021...
+ [0:00:00.002]Script completed in scope global: script
+ -------------------------------------------------------------------------------- 
+ *** Script: Hello World
+ --------------------------------------------------------------------------------
+ 
+ > var gr=new GlideRecord('task');
+ > gr.setLimit(1);
+ > gr.query();
+ > gr.next();
+ > gs.print(gr.number + ' - ' + gr.short_description);
+ >
+ Submitting to demo021...
+ [0:00:00.036]Script completed in scope global: script
+ --------------------------------------------------------------------------------
+ *** Script: PRJTASK0010675 - Install/deploy software
+ --------------------------------------------------------------------------------
+
+Snow-runner can also run as a read-only console, displaying the results of script commands piped to it from other programs, such as an IDE.
+
+-->
